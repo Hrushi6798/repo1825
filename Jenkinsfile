@@ -4,8 +4,8 @@ node('built-in')
 	{
     git 'https://github.com/yankils/hello-world.git'
 	}
-    stage('Continuous Build') 
+    stage('Continuous Build_master') 
 	{
-    sh label: '', script: 'mvn package_master'
+    sh label: '', script: 'mvn package'
 	}
 }
